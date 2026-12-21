@@ -18,11 +18,9 @@ Ingeniero de Sistemas y Computación (UPTC) con un año de experiencia como Prac
 
 Tengo una base sólida en desarrollo backend y herramientas en la nube. Desarrollo aplicaciones web y servicios backend con Java, Spring Boot, Node.js, TypeScript y JavaScript, integro APIs REST, trabajo con bases de datos SQL y NoSQL, automatizo pruebas y despliegues, y aplico prácticas de desarrollo seguro.
 
-| | |
-|:--|:--|
-| **Enfoque** | Backend, automatización de pruebas y despliegues, seguridad de aplicaciones |
-| **Formación reciente** | Azure, Docker, Power Platform, Power BI y fundamentos de LLMs |
-| **Idiomas** | Español (nativo) · Inglés (B2) |
+- **Enfoque:** backend, automatización de pruebas y despliegues, seguridad de aplicaciones.
+- **Formación reciente:** Azure, Docker, Power Platform, Power BI y fundamentos de LLMs.
+- **Idiomas:** español (nativo) · inglés (B2).
 
 ## Experiencia
 
@@ -39,7 +37,7 @@ Participación en proyectos de tecnología en un entorno ágil: desarrollo y sop
 
 ## Stack técnico
 
-| | |
+| Área | Herramientas |
 |:--|:--|
 | **Lenguajes** | <img src="https://img.shields.io/badge/-Java-06402B?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />&nbsp;<img src="https://img.shields.io/badge/-Scala-06402B?style=flat-square&logo=scala&logoColor=white" alt="Scala" />&nbsp;<img src="https://img.shields.io/badge/-JavaScript-06402B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />&nbsp;<img src="https://img.shields.io/badge/-TypeScript-06402B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />&nbsp;<img src="https://img.shields.io/badge/-Python-06402B?style=flat-square&logo=python&logoColor=white" alt="Python" />&nbsp;<img src="https://img.shields.io/badge/-PHP-06402B?style=flat-square&logo=php&logoColor=white" alt="PHP" /> |
 | **Backend y runtime** | <img src="https://img.shields.io/badge/-Spring%20Boot-06402B?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot" />&nbsp;<img src="https://img.shields.io/badge/-Node.js-06402B?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />&nbsp;<img src="https://img.shields.io/badge/-Express.js-06402B?style=flat-square&logo=express&logoColor=white" alt="Express.js" />&nbsp;<img src="https://img.shields.io/badge/-Laravel-06402B?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />&nbsp;<img src="https://img.shields.io/badge/-NestJS-06402B?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> |
@@ -79,8 +77,8 @@ Participación en proyectos de tecnología en un entorno ágil: desarrollo y sop
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=compact&theme=transparent&hide_border=true&title_color=F4F4F2&text_color=9da7b3&langs_count=8&card_width=445">
-  <img alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=compact&theme=transparent&hide_border=true&title_color=111111&text_color=59636e&langs_count=8&card_width=445" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=normal&theme=transparent&hide_border=true&title_color=F4F4F2&text_color=9da7b3&langs_count=8&card_width=445">
+  <img alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=normal&theme=transparent&hide_border=true&title_color=111111&text_color=59636e&langs_count=8&card_width=445" />
 </picture>
 
 <picture>
@@ -99,3 +97,11 @@ Participación en proyectos de tecnología en un entorno ágil: desarrollo y sop
 Abierto a oportunidades en desarrollo backend y full stack.
 
 [LinkedIn](https://www.linkedin.com/in/jhon-castro28) &nbsp;·&nbsp; [jhoncastromancipe@gmail.com](mailto:jhoncastromancipe@gmail.com)
+
+---
+
+<div align="center">
+
+<sub><i>La noche parece más oscura cuando está a punto de amanecer :)</i></sub>
+
+</div>
