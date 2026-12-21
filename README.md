@@ -1,217 +1,101 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=header&fontColor=fff&animation=twinkling&fontAlignY=32"/>
-</div>
 
-# ¡Hola! 👋 Soy Jhon Castro Mancipe
+# Jhon Jairo Castro Mancipe
 
-<div align="center">
+**Ingeniero de Sistemas y Computación · Desarrollo backend, automatización, calidad y seguridad**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Backend+Developer;Always+learning+new+technologies!)
+Tunja, Colombia
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white)](http://www.linkedin.com/in/jhon-castro28)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:jhoncastrom28@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jhon-castro28) &nbsp;·&nbsp; [Correo](mailto:jhoncastromancipe@gmail.com) &nbsp;·&nbsp; [Proyectos](#proyectos) &nbsp;·&nbsp; [Stack](#stack-técnico)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## Sobre mí
 
-**Systems and Computing Engineering Student (9th semester)** passionate about creating robust and scalable technological solutions. With solid experience in backend development and agile methodologies, I specialize in building applications that combine elegant design with solid architecture.
+Ingeniero de Sistemas y Computación (UPTC) con un año de experiencia como Practicante de Tecnología en Seguros SURA, trabajando en desarrollo, automatización, calidad y seguridad de software dentro de equipos ágiles.
 
-- 💼 **Focus**: Backend Development & Full Stack Solutions
-- 🌱 **Currently Learning**: Microservices Architecture, Advanced Cloud Computing & DevOps
-- 🎯 **Goal**: Contributing to innovative projects that drive technological advancement
+Tengo una base sólida en desarrollo backend y herramientas en la nube. Desarrollo aplicaciones web y servicios backend con Java, Spring Boot, Node.js, TypeScript y JavaScript, integro APIs REST, trabajo con bases de datos SQL y NoSQL, automatizo pruebas y despliegues, y aplico prácticas de desarrollo seguro.
 
----
+| | |
+|:--|:--|
+| **Enfoque** | Backend, automatización de pruebas y despliegues, seguridad de aplicaciones |
+| **Formación reciente** | Azure, Docker, Power Platform, Power BI y fundamentos de LLMs |
+| **Idiomas** | Español (nativo) · Inglés (B2) |
 
-## 🛠️ Technical Stack
+## Experiencia
 
-### 💻 Programming Languages
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+**Practicante de Tecnología — Seguros SURA Colombia** &nbsp;·&nbsp; Ene 2026 – Actualidad
 
-### 🚀 Backend Frameworks & Runtime
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+Participación en proyectos de tecnología en un entorno ágil: desarrollo y soporte de aplicaciones, automatización de despliegues y pruebas, y mejora de la calidad y la seguridad del software.
 
-### 🌐 Frontend Technologies
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+- **Backend:** validaciones del lado del servidor, filtros HTTP y paginación de servicios en aplicaciones y microservicios con Java y Spring Boot, con sus pruebas unitarias.
+- **Seguridad:** remediación de vulnerabilidades con base en OWASP Top 10 (consultas SQL parametrizadas, saneamiento de entradas, control de acceso y cabeceras HTTP), verificadas con Burp Suite y Checkmarx.
+- **Modernización:** actualización de versiones de Java, Node.js y librerías obsoletas, y apoyo en migraciones de tecnologías.
+- **Pruebas:** automatización de flujos críticos de negocio con Java, Serenity BDD y Gherkin, integrados a los pipelines.
+- **CI/CD y nube:** estabilización de pipelines de Azure, adaptación de proyectos SBT y Gradle a un repositorio de artefactos en la nube y apoyo en la migración de una aplicación entre dos entornos de nube.
+- **Arquitectura e IA:** documentación de aplicaciones con el modelo C4 y participación en un grupo interno sobre uso eficiente de IA.
 
-### 🗄️ Databases & Data Management
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+## Stack técnico
 
-### 🔧 ORM & Database Tools
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Sequelize](https://img.shields.io/badge/-Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
-![Hibernate](https://img.shields.io/badge/-Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+| | |
+|:--|:--|
+| **Lenguajes** | <img src="https://img.shields.io/badge/-Java-06402B?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />&nbsp;<img src="https://img.shields.io/badge/-Scala-06402B?style=flat-square&logo=scala&logoColor=white" alt="Scala" />&nbsp;<img src="https://img.shields.io/badge/-JavaScript-06402B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />&nbsp;<img src="https://img.shields.io/badge/-TypeScript-06402B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />&nbsp;<img src="https://img.shields.io/badge/-Python-06402B?style=flat-square&logo=python&logoColor=white" alt="Python" />&nbsp;<img src="https://img.shields.io/badge/-PHP-06402B?style=flat-square&logo=php&logoColor=white" alt="PHP" /> |
+| **Backend y runtime** | <img src="https://img.shields.io/badge/-Spring%20Boot-06402B?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot" />&nbsp;<img src="https://img.shields.io/badge/-Node.js-06402B?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />&nbsp;<img src="https://img.shields.io/badge/-Express.js-06402B?style=flat-square&logo=express&logoColor=white" alt="Express.js" />&nbsp;<img src="https://img.shields.io/badge/-Laravel-06402B?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />&nbsp;<img src="https://img.shields.io/badge/-NestJS-06402B?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> |
+| **Frontend** | <img src="https://img.shields.io/badge/-React-06402B?style=flat-square&logo=react&logoColor=white" alt="React" />&nbsp;<img src="https://img.shields.io/badge/-Next.js-06402B?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />&nbsp;<img src="https://img.shields.io/badge/-HTML5-06402B?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />&nbsp;<img src="https://img.shields.io/badge/-CSS3-06402B?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />&nbsp;<img src="https://img.shields.io/badge/-Tailwind%20CSS-06402B?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /> |
+| **Bases de datos y ORM** | <img src="https://img.shields.io/badge/-MySQL-06402B?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />&nbsp;<img src="https://img.shields.io/badge/-PostgreSQL-06402B?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />&nbsp;<img src="https://img.shields.io/badge/-MongoDB-06402B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />&nbsp;<img src="https://img.shields.io/badge/-Redis-06402B?style=flat-square&logo=redis&logoColor=white" alt="Redis" />&nbsp;<img src="https://img.shields.io/badge/-Prisma-06402B?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />&nbsp;<img src="https://img.shields.io/badge/-Sequelize-06402B?style=flat-square&logo=sequelize&logoColor=white" alt="Sequelize" />&nbsp;<img src="https://img.shields.io/badge/-Hibernate-06402B?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" /> |
+| **Nube y DevOps** | <img src="https://img.shields.io/badge/-Azure-06402B?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Azure" />&nbsp;<img src="https://img.shields.io/badge/-Azure%20DevOps-06402B?style=flat-square&logo=azure-devops&logoColor=white" alt="Azure DevOps" />&nbsp;<img src="https://img.shields.io/badge/-AWS-06402B?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />&nbsp;<img src="https://img.shields.io/badge/-Docker-06402B?style=flat-square&logo=docker&logoColor=white" alt="Docker" />&nbsp;<img src="https://img.shields.io/badge/-Git-06402B?style=flat-square&logo=git&logoColor=white" alt="Git" />&nbsp;<img src="https://img.shields.io/badge/-GitHub%20Actions-06402B?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />&nbsp;<img src="https://img.shields.io/badge/-Artifactory-06402B?style=flat-square&logo=jfrog&logoColor=white" alt="Artifactory" />&nbsp;<img src="https://img.shields.io/badge/-Gradle-06402B?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />&nbsp;<img src="https://img.shields.io/badge/-SBT-06402B?style=flat-square&logo=scala&logoColor=white" alt="SBT" /> |
+| **APIs** | <img src="https://img.shields.io/badge/-REST%20API-06402B?style=flat-square&logo=postman&logoColor=white" alt="REST API" />&nbsp;<img src="https://img.shields.io/badge/-GraphQL-06402B?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />&nbsp;<img src="https://img.shields.io/badge/-Postman-06402B?style=flat-square&logo=postman&logoColor=white" alt="Postman" /> |
+| **Calidad y seguridad** | <img src="https://img.shields.io/badge/-Serenity%20BDD-06402B?style=flat-square&logo=cucumber&logoColor=white" alt="Serenity BDD" />&nbsp;<img src="https://img.shields.io/badge/-Gherkin-06402B?style=flat-square&logo=cucumber&logoColor=white" alt="Gherkin" />&nbsp;<img src="https://img.shields.io/badge/-JUnit-06402B?style=flat-square&logo=junit5&logoColor=white" alt="JUnit" />&nbsp;<img src="https://img.shields.io/badge/-SonarQube-06402B?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />&nbsp;<img src="https://img.shields.io/badge/-Burp%20Suite-06402B?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />&nbsp;<img src="https://img.shields.io/badge/-Checkmarx-06402B?style=flat-square" alt="Checkmarx" />&nbsp;<img src="https://img.shields.io/badge/-OWASP%20Top%2010-06402B?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Top 10" /> |
+| **Automatización y BI** | <img src="https://img.shields.io/badge/-Power%20BI-06402B?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />&nbsp;<img src="https://img.shields.io/badge/-Power%20Apps-06402B?style=flat-square&logo=powerapps&logoColor=white" alt="Power Apps" />&nbsp;<img src="https://img.shields.io/badge/-Power%20Automate-06402B?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate" /> |
+| **Diseño y metodología** | <img src="https://img.shields.io/badge/-Figma-06402B?style=flat-square&logo=figma&logoColor=white" alt="Figma" />&nbsp;<img src="https://img.shields.io/badge/-Scrum-06402B?style=flat-square" alt="Scrum" />&nbsp;<img src="https://img.shields.io/badge/-Modelo%20C4-06402B?style=flat-square" alt="Modelo C4" /> |
 
-### ☁️ Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+## Proyectos
 
-### 🐳 DevOps & Containerization
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+| Proyecto | Descripción | Tecnologías |
+|:--|:--|:--|
+| [**Process Scheduler Simulator**](https://github.com/jhoncastro28/process-scheduler-simulator) | Implementación de algoritmos de planificación (Round Robin, FCFS, Priority Scheduling) para analizar su eficiencia, con control de procesos y visualización de métricas. | TypeScript, Node.js |
+| **SmartGrids Simulation** | Modelo de distribución y consumo de energía con front-end interactivo y lógica de back-end, desarrollado en equipo con metodologías ágiles. | JavaScript, MongoDB, Express |
 
-### 🔗 API & Communication
-![REST API](https://img.shields.io/badge/-REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+## Educación y certificaciones
 
-### 🎨 Design Tools
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+**Ingeniería de Sistemas y Computación** — Universidad Pedagógica y Tecnológica de Colombia (UPTC), Tunja
 
----
+| Curso | Plataforma | Fecha |
+|:--|:--|:--|
+| Power Apps y Power Automate | Platzi | Dic 2026 |
+| Power BI Avanzado | Platzi | Dic 2026 |
+| Fundamentos de LLMs | Platzi | Nov 2026 |
+| Docker: Fundamentos | Platzi | Sep 2026 |
 
-## 📊 GitHub Analytics & Metrics
+## Actividad en GitHub
 
 <div align="center">
 
-### 📈 Overall Statistics
-<img src="https://github-readme-stats.vercel.app/api?username=jhoncastro28&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&line_height=27" alt="GitHub Stats" height="200"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jhoncastro28&show_icons=true&theme=transparent&hide_border=true&title_color=F4F4F2&text_color=9da7b3&icon_color=0B5F41&count_private=true&include_all_commits=true&line_height=27">
+  <img alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=jhoncastro28&show_icons=true&theme=transparent&hide_border=true&title_color=111111&text_color=59636e&icon_color=06402B&count_private=true&include_all_commits=true&line_height=27" />
+</picture>
 
-### 💻 Most Used Languages
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=compact&theme=radical&hide_border=true&langs_count=10&card_width=445" alt="Most Used Languages" height="200"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=compact&theme=transparent&hide_border=true&title_color=F4F4F2&text_color=9da7b3&langs_count=8&card_width=445">
+  <img alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhoncastro28&layout=compact&theme=transparent&hide_border=true&title_color=111111&text_color=59636e&langs_count=8&card_width=445" />
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jhoncastro28&theme=transparent&hide_border=true&stroke=30363d&ring=0B5F41&fire=0B5F41&currStreakNum=F4F4F2&sideNums=F4F4F2&currStreakLabel=F4F4F2&sideLabels=9da7b3&dates=9da7b3">
+  <img alt="Racha de contribuciones" src="https://streak-stats.demolab.com?user=jhoncastro28&theme=transparent&hide_border=true&stroke=30363d&ring=06402B&fire=06402B&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=59636e&dates=59636e" />
+</picture>
 
-### 🔥 Contribution Streak & Activity
-<div align="center">
+<br>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jhoncastro28&theme=radical&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🏆 Professional Development
-
-```typescript
-interface EngineerProfile {
-  currentFocus: string[];
-  technicalStrengths: string[];
-  developmentMethodologies: string[];
-  careerGoals: string[];
-}
-
-const jhonCastro: EngineerProfile = {
-  currentFocus: [
-    "Backend Architecture: Spring Boot microservices and enterprise patterns",
-    "Full Stack Development: React ecosystems with modern state management",
-    "Algorithm Implementation: Operating systems and process scheduling",
-    "Database Design: Optimization and performance tuning strategies"
-  ],
-  technicalStrengths: [
-    "Clean Code Architecture: SOLID principles and design patterns",
-    "API Development: RESTful services and comprehensive documentation", 
-    "Agile Development: Scrum methodology and collaborative teamwork",
-    "Problem Solving: Complex algorithm implementation and optimization"
-  ],
-  developmentMethodologies: [
-    "Test-Driven Development (TDD)",
-    "Continuous Integration/Continuous Deployment (CI/CD)",
-    "Version Control: Git workflows and branching strategies",
-    "Code Review: Quality assurance and knowledge sharing"
-  ],
-  careerGoals: [
-    "Enterprise Backend Development specialization",
-    "Cloud Architecture and distributed systems mastery",
-    "Technical Leadership and team mentoring",
-    "Open Source contributions and community engagement"
-  ]
-};
-```
-
----
-
-## 📚 Education & Certifications
-
-**🎓 Universidad Pedagógica y Tecnológica de Colombia (UPTC)**
-- **Computer Systems Engineering** - 9th Semester (Oct 2021 - Now)
-- **Focus Areas**: Software Architecture, Algorithms, Database Systems, Operating Systems
-
-**📜 Professional Certifications**
-- **Fullstack JavaScript Development** - Código Facilito
-- **Professional Backend with Microservices** - Código Facilito
-- **English Proficiency**: B1 level, progressing towards B2
-
----
-
-## 💡 Technical Expertise
-
-### 🏗️ Backend Development
-- **Enterprise Architecture**: Spring Boot applications with JPA, Security, and Actuator
-- **API Design**: RESTful services, authentication systems, and comprehensive documentation
-- **Database Management**: MySQL, MongoDB optimization and performance tuning
-- **Microservices**: Service decomposition and inter-service communication patterns
-
-### 🌐 Frontend Development
-- **Modern React**: Hooks, Context API, state management, and component architecture
-- **TypeScript Integration**: Type-safe development and enhanced code maintainability
-- **Responsive Design**: Mobile-first approach and cross-browser compatibility
-
-### ⚙️ Development Practices
-- **Version Control**: Advanced Git workflows and collaborative development
-- **Agile Methodologies**: Scrum practices and iterative development processes
-- **Code Quality**: Clean code principles, code reviews, and documentation standards
-- **Algorithm Design**: Data structures implementation and computational complexity analysis
-
----
-
-## 📈 Dynamic Activity Tracking
-
-<div align="center">
-
-### 🔥 Contribution Activity (Auto-updating)
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jhoncastro28&theme=react-dark&hide_border=true&area=true)
-
-### 🐍 Contributions
 <img src="https://raw.githubusercontent.com/jhoncastro28/jhoncastro28/output/snake.svg" alt="Snake animation" />
 
 </div>
 
----
+## Contacto
 
-## 📫 Let's Connect!
+Abierto a oportunidades en desarrollo backend y full stack.
 
-I'm always excited to discuss new opportunities, innovative projects, or technical collaborations. Whether you're looking for a dedicated backend developer, a full-stack contributor, or someone passionate about creating efficient technological solutions, let's connect!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/jhon-castro28)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhoncastrom28@gmail.com)
-
-
-
-<img src="https://komarev.com/ghpvc/?username=jhoncastro28&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-
-⭐ **Don't forget to star the repositories you find interesting!** ⭐
-
-</div>
-
----
-
-<div align="center">
-
-*"La noche parece más oscura cuando está a punto de amanecer :)"*
-
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer&animation=fadeIn"/>
-</div>
+[LinkedIn](https://www.linkedin.com/in/jhon-castro28) &nbsp;·&nbsp; [jhoncastromancipe@gmail.com](mailto:jhoncastromancipe@gmail.com)
